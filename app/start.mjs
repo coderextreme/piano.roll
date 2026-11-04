@@ -5,7 +5,7 @@ import inquirer from 'inquirer';
 import * as emit from './transports/socket-io.mjs';
 
 // Set up a new input.
-import * as midi from 'midi';
+import * as midi from '@julusian/midi';
 
 input = new midi.default.Input();
 
